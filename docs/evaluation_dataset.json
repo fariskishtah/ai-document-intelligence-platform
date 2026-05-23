@@ -1,0 +1,37 @@
+[
+  {
+    "id": "refund-window",
+    "question": "What is the refund window?",
+    "expected_answer": "Customers may request a refund within 30 days of purchase.",
+    "relevant_keywords": ["refund", "30 days", "purchase"],
+    "document_hint": "docs/sample_policy.md"
+  },
+  {
+    "id": "security-controls",
+    "question": "What security controls are required for customer records and production access?",
+    "expected_answer": "Customer records are encrypted at rest and in transit, and production access requires multi-factor authentication and quarterly access reviews.",
+    "relevant_keywords": ["encrypted", "multi-factor", "quarterly access reviews"],
+    "document_hint": "docs/sample_policy.md"
+  },
+  {
+    "id": "support-sla",
+    "question": "How quickly should standard support requests receive an initial response?",
+    "expected_answer": "Standard support requests receive an initial response within two business days.",
+    "relevant_keywords": ["support", "two business days", "initial response"],
+    "document_hint": "docs/sample_policy.md"
+  },
+  {
+    "id": "arabic-refund-window",
+    "question": "ما هي مدة طلب الاسترداد؟",
+    "expected_answer": "يمكن للعملاء طلب الاسترداد خلال 30 يوما من تاريخ الشراء.",
+    "relevant_keywords": ["الاسترداد", "30 يوما", "الشراء"],
+    "document_hint": "docs/sample_arabic_english_policy.md"
+  },
+  {
+    "id": "mixed-security-controls",
+    "question": "What are the متطلبات الأمان for production access?",
+    "expected_answer": "Production access requires multi-factor authentication and quarterly access reviews.",
+    "relevant_keywords": ["multi-factor", "quarterly access reviews", "الأمان"],
+    "document_hint": "docs/sample_arabic_english_policy.md"
+  }
+]
